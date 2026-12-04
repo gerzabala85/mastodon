@@ -2,8 +2,8 @@
 # important settings can be changed from the admin interface.
 
 defaults: &defaults
-  site_title: Mastodon
-  site_short_description: ''
+  site_title: Barrani Social
+  site_short_description: 'La red social argentina, libre y federada. ¡Sumate a la charla!'
   site_description: ''
   site_extended_description: ''
   site_terms: ''
@@ -21,7 +21,7 @@ defaults: &defaults
   preview_sensitive_media: false
   noindex: false
   theme: 'default'
-  theme_color: 'indigo'
+  theme_color: 'cyan'
   thumbnail_description: ''
   trends: true
   trendable_by_default: false

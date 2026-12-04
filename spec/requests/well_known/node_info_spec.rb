@@ -63,8 +63,8 @@ RSpec.describe 'The well-known node-info endpoints' do
 
     let(:expected_metadata) do
       {
-        nodeName:	'Mastodon',
-        nodeDescription:	'',
+        nodeName:	'Barrani Social',
+        nodeDescription:	'La red social argentina, libre y federada. ¡Sumate a la charla!',
         optInServerDirectory: 'true',
         optInServerRecommendation: false,
       }
