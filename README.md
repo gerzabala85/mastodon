@@ -11,6 +11,7 @@
 - 🇦🇷 **Español de Argentina por defecto** (`DEFAULT_LOCALE=es-AR`): voseo en toda la interfaz, mails y panel de administración.
 - 🩵 **Celeste de fábrica**: el color de acento por defecto es `cyan`, el más cercano al celeste.
 - 💬 **Marca propia**: nombre del sitio "Barrani Social", logos e íconos nuevos (globo de diálogo celeste con un solcito).
+- 📜 **Reglas y "Acerca de" en criollo**: siete reglas de convivencia y una presentación listas para usar (y editar).
 - 🌐 Todo lo bueno de Mastodon: línea de tiempo cronológica sin algoritmos, moderación comunitaria, encuestas, publicaciones con advertencia de contenido, listas, filtros y apps para celular compatibles.
 
 ## Ponerla en marcha
@@ -74,6 +75,8 @@ Abrí `http://localhost:3000`. La interfaz ya aparece en español de Argentina p
    ```bash
    docker compose run --rm web bin/tootctl accounts create admin --email vos@tudominio.com.ar --confirmed --role Owner
    ```
+
+`db:setup` también carga las **reglas del servidor** y el texto de **Acerca de** de Barrani Social (en `db/seeds/06_barrani_defaults.rb`). Si ya tenías la base creada, cargalos con `docker compose run --rm web bundle exec rails db:seed`; no pisan reglas ni textos que ya existan.
 
 Después, desde **Preferencias → Administración → Configuración del servidor** podés ajustar la descripción, las reglas, el modo de registro y subir tu propia imagen de portada.
 
