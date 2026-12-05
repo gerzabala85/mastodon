@@ -1,0 +1,14 @@
+{
+  "name": "sonabox",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reproductor de música PWA autoalojado: busca, descarga y escucha sin conexión",
+  "type": "module",
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^2.0.2"
+  }
+}

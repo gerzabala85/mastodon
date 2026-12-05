@@ -1,0 +1,14 @@
+# Alternativa a Easypanel: docker compose up -d --build
+services:
+  sonabox:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      APP_PASSWORD: "cambia-esta-contraseña"
+      APP_NAME: "SonaBox"
+    volumes:
+      - sonabox-data:/data
+volumes:
+  sonabox-data:
