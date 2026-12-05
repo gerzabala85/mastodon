@@ -37,6 +37,10 @@ bin/dev
 
 Abrí `http://localhost:3000`. La interfaz ya aparece en español de Argentina porque `.env.development` define `DEFAULT_LOCALE=es-AR`.
 
+### Producción en Easypanel (recomendado)
+
+Hay un archivo listo, [`docker-compose.easypanel.yml`](docker-compose.easypanel.yml), que levanta todo en un solo servicio. Además genera las claves, crea la base de datos y la cuenta de administrador solo. Seguí la guía paso a paso: **[docs/EASYPANEL.md](docs/EASYPANEL.md)**.
+
 ### Producción con Docker
 
 1. Copiá el ejemplo de configuración:
